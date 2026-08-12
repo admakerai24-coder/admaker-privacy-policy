@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية - AdMakerAI</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #fff;
+            padding: 40px 50px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #6A1B9D;
+            font-size: 28px;
+            border-bottom: 3px solid #6A1B9D;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #4A148C;
+            font-size: 20px;
+            margin-top: 30px;
+        }
+        p, li {
+            color: #333;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+        ul {
+            padding-right: 20px;
+        }
+        .highlight {
+            background-color: #f3e5f5;
+            padding: 15px 20px;
+            border-radius: 10px;
+            border-right: 4px solid #6A1B9D;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            color: #777;
+            font-size: 14px;
+        }
+        .important-note {
+            background-color: #fff3cd;
+            border-right: 4px solid #ffc107;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 سياسة الخصوصية</h1>
+        <p><strong>آخر تحديث: 12 أغسطس 2026</strong></p>
+
+        <div class="important-note">
+            <strong>📌 ملخص سريع:</strong> تطبيق AdMakerAI يجمع بعض البيانات الضرورية (مثل البريد الإلكتروني وصور المنتج) لتشغيل خدمة إنشاء الفيديوهات الإعلانية بالذكاء الاصطناعي. نحن لا نبيع بياناتك، ونشاركها فقط مع شركاء موثوقين لإتمام الخدمة التي طلبتها.
+        </div>
+
+        <p>نحن في <strong>AdMakerAI</strong> نلتزم بحماية خصوصيتك وضمان الشفافية الكاملة. توضح هذه السياسة كيفية جمع واستخدام وحماية بياناتك عند استخدام تطبيقنا.</p>
+
+        <h2>📌 1. المعلومات التي نجمعها</h2>
+        <p>نجمع نوعين من البيانات:</p>
+        <ul>
+            <li><strong>المعلومات الشخصية:</strong>
+                <ul>
+                    <li><strong>البريد الإلكتروني:</strong> عند تسجيل الدخول عبر Google، نقوم بتخزين بريدك الإلكتروني لإنشاء حسابك وإدارته.</li>
+                    <li><strong>صور المنتج:</strong> الصور التي ترفعها لتوليد الفيديو الإعلاني. تتم معالجتها بواسطة الذكاء الاصطناعي لحظياً ولا نقوم بتخزينها بعد إنشاء الفيديو.</li>
+                </ul>
+            </li>
+            <li><strong>المعلومات غير الشخصية (بيانات الاستخدام):</strong>
+                <ul>
+                    <li>نوع الجهاز، إصدار نظام التشغيل، اللغة المفضلة، ومعرف الإعلان (لتخصيص الإعلانات وتحسين الأداء).</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h2>🔧 2. كيفية استخدام المعلومات</h2>
+        <ul>
+            <li><strong>للتشغيل الأساسي للتطبيق:</strong> إنشاء فيديوهات إعلانية بناءً على صورك واختياراتك (الصوت، اللغة، البرنت).</li>
+            <li><strong>للتحليلات والتحسين:</strong> فهم كيفية استخدام التطبيق لتطوير الميزات وتحسين تجربة المستخدم.</li>
+            <li><strong>للتواصل والدعم:</strong> الرد على استفساراتك وإرسال إشعارات مهمة (بموافقتك).</li>
+            <li><strong>للإعلانات:</strong> عرض إعلانات مكافأة (Rewarded Ads) عبر شركائنا.</li>
+        </ul>
+
+        <h2>🤝 3. مشاركة المعلومات مع أطراف ثالثة</h2>
+        <p>نحن لا نبيع بياناتك. لكن نشاركها مع شركاء موثوقين لتشغيل الخدمة:</p>
+        <ul>
+            <li><strong>خدمات الذكاء الاصطناعي:</strong> (ElevenLabs لتوليد الصوت، Hugging Face لمعالجة النماذج) لإنشاء المحتوى المطلوب.</li>
+            <li><strong>خدمات الدفع:</strong> (Lemon Squeezy) لإتمام عمليات شراء الأرصدة والاشتراكات بشكل آمن.</li>
+            <li><strong>خدمات التخزين والتحليلات:</strong> (Supabase) لتخزين بيانات الحساب وتحسين الأداء.</li>
+            <li><strong>شبكات الإعلانات:</strong> (AppLovin و Meta Audience Network) لعرض إعلانات مكافأة.</li>
+        </ul>
+
+        <h2>🛡️ 4. أمان البيانات</h2>
+        <p>نتخذ إجراءات أمنية متقدمة لحماية بياناتك:</p>
+        <ul>
+            <li><strong>التشفير أثناء النقل:</strong> جميع البيانات المنقولة بين تطبيقك وخوادمنا مشفرة عبر بروتوكول HTTPS.</li>
+            <li><strong>التخزين الآمن:</strong> نستخدم قواعد بيانات آمنة لحماية معلومات حسابك.</li>
+            <li><strong>الوصول المحدود:</strong> فقط الفريق التقني المصرح له يمكنه الوصول إلى بيانات النظام لأغراض الصيانة.</li>
+        </ul>
+
+        <h2>👶 5. خصوصية الأطفال</h2>
+        <p>تطبيقنا موجه للأشخاص فوق سن 13 عاماً. لا نقوم عن قصد بجمع أي معلومات من الأطفال دون هذا السن. إذا اكتشفنا ذلك، سنحذف البيانات فوراً.</p>
+
+        <h2>🗑️ 6. الاحتفاظ بالبيانات وحذفها</h2>
+        <ul>
+            <li><strong>الاحتفاظ:</strong> نحتفظ ببيانات حسابك طالما كان نشطاً.</li>
+            <li><strong>الحذف عند الطلب:</strong> يمكنك طلب حذف بياناتك في أي وقت عبر البريد الإلكتروني أدناه. سنقوم بحذفها خلال 30 يوماً من تاريخ الطلب.</li>
+            <li><strong>الحذف التلقائي:</strong> يتم حذف صور المنتج المرفوعة فوراً بعد معالجتها وإنشاء الفيديو.</li>
+        </ul>
+
+        <h2>📧 7. الاتصال بنا</h2>
+        <div class="highlight">
+            <p>إذا كان لديك أي استفسار حول سياسة الخصوصية أو ترغب في حذف بياناتك، يرجى التواصل معنا عبر البريد الإلكتروني:</p>
+            <p style="font-size: 20px; font-weight: bold; color: #6A1B9D;">📧 admakerai24@gmail.com</p>
+        </div>
+
+        <h2>🔄 8. التغييرات على السياسة</h2>
+        <p>قد نقوم بتحديث سياسة الخصوصية من وقت لآخر. سيتم إعلامك بأي تغييرات جوهرية عبر التطبيق أو البريد الإلكتروني. ننصحك بمراجعة هذه الصفحة بشكل دوري.</p>
+
+        <div class="footer">
+            <p>© 2026 AdMakerAI - جميع الحقوق محفوظة</p>
+            <p style="font-size: 12px;">للتواصل: admakerai24@gmail.com</p>
+        </div>
+    </div>
+</body>
+</html>
